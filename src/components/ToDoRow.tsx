@@ -1,7 +1,12 @@
 import React from 'react';
 
 
-function ToDoRow(props: { row_id: number; task_name: string; assigned_to: string; deleteTask: Function  }): React.ReactElement {
+export const ToDoRow: React.FC<{ 
+    row_id: number; 
+    task_name: string; 
+    assigned_to: string; 
+    deleteTask: Function 
+ }> = (props) => {
     return (
         <tr> 
             <th scope="row">{props.row_id}</th>
@@ -15,5 +20,3 @@ function ToDoRow(props: { row_id: number; task_name: string; assigned_to: string
         </tr>
     );
 }
-
-export default ToDoRow;

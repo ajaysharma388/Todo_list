@@ -1,8 +1,8 @@
 import React from 'react';
 import { ToDoItem } from "./ToDoItem";
-import ToDoRow from "./ToDoRow";
+import { ToDoRow } from "./ToDoRow";
 
-function ToDoTable(props: {todos: ToDoItem[], deleteTask: Function}): React.ReactElement {
+export const ToDoTable: React.FC<{todos: ToDoItem[], deleteTask: Function}> = (props) => {
     return (
         <table className="table table-hover" >
               <thead>
@@ -27,5 +27,3 @@ function ToDoTable(props: {todos: ToDoItem[], deleteTask: Function}): React.Reac
           </table>
     );
 }
-
-export default ToDoTable;

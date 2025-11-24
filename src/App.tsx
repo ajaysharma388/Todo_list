@@ -1,11 +1,11 @@
-import {useState} from 'react';
-import ToDoTable from './components/ToDoTable';
-import AddToDoForm from './components/AddToDoForm';
+import { useState } from 'react';
+import { ToDoTable } from './components/ToDoTable';
+import { AddToDoForm } from './components/AddToDoForm';
 import main from './components/main';
 import { ToDoItem } from './components/ToDoItem';
 import React from 'react';
 
-function App(): React.ReactElement {
+export const App: React.FC = () => {
 
   const [showTodoForm, setShowTodoForm] = useState(false);
   const [todos_list, updateTodo] = useState(main() as ToDoItem[]);
@@ -51,5 +51,3 @@ function App(): React.ReactElement {
     </div>
   );
 }
-
-export default App;

@@ -1,6 +1,6 @@
 import React, {useState} from "react";
 
-function AddToDoForm(props: { addToDo: Function }) {
+export const AddToDoForm: React.FC<{ addToDo: Function }> = (props) => {
     const [description, setDescription] = useState("");
     const [assignedTo, setAssignedTo] = useState("");
 
@@ -40,5 +40,3 @@ function AddToDoForm(props: { addToDo: Function }) {
         </div>
     );
 }
-
-export default AddToDoForm;
